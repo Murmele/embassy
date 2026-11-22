@@ -98,6 +98,7 @@ compile_error!("feature `cross-domain-pins` is only valid for nRF54L15, nRF54L10
 // This mod MUST go first, so that the others see its macros.
 pub(crate) mod fmt;
 pub(crate) mod util;
+pub use util::slice_in_ram_or;
 
 #[cfg(feature = "_time-driver")]
 mod time_driver;
